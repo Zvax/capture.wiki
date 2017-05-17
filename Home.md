@@ -1,1 +1,1 @@
-Welcome to the capture wiki!
+Stuff I must not forget, or later move to a more relevant place
